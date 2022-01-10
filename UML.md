@@ -1,1 +1,1 @@
-![image](https://github.com/adiOmann/Ex4_OOP/blob/master/uml.pptx)
+![image](https://github.com/adiOmann/Ex4_OOP/blob/master/UML.jpeg)
